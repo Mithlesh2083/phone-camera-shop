@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phone & Camera Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Phone & Camera Shop</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Latest Phones & Cameras</h2>
+    <p>Find the best deals here!</p>
+    <button onclick="window.location.href='products.html'">Shop Now</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Phone & Camera Shop</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

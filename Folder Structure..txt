@@ -1,0 +1,7 @@
+/phone-camera-shop
+   ├── index.html
+   ├── products.html
+   ├── cart.html
+   ├── style.css
+   ├── script.js
+   └── images/   (store product images here)
